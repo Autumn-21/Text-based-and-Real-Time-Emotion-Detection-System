@@ -1,0 +1,8 @@
+Anger: Text: I can't believe you did that! I'm so furious right now!
+Disgust: Text: The smell in here is absolutely revolting. I can't stand it.
+Fear: Text: I felt a chill run down my spine as I walked through the dark alley.
+Joy: Text: Winning the lottery was the happiest moment of my life!
+Neutral: Text: It's going to rain tomorrow.
+Sadness: Text: "Hearing the news of his departure left me feeling incredibly sad.
+Shame: Text: I was deeply ashamed of my actions and couldn't face anyone.
+Surprise: Text: When they shouted 'surprise!', I was completely taken aback.
